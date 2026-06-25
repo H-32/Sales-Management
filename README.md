@@ -318,6 +318,16 @@ Tabs:
 
 ---
 
+---
+## Features
+
+* Provides a simple and clear project structure.
+* Helps users understand the main purpose of the application.
+* Can be extended with additional improvements and documentation.
+* Suitable for learning, testing, and future development.
+---
+
+
 ## 🧭 Possible Future Improvements
 
 Some ideas you can add later:
